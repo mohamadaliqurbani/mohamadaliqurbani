@@ -13,7 +13,7 @@
 ### 🚀 About Me
 
 - 💻 **Full Stack Web Developer** passionate about building modern web applications
-- 🔧 Specializing in **PHP**, **Laravel**, and **Vue.js**
+- 🔧 Specializing in **PHP**, **Laravel**
 - 🔨 Currently working with **Laravel Framework**, **Spring Boot Framework** and **RESTful APIs**
 - 📚 Always eager to learn new technologies and improve my craft
 - 🌱 Currently exploring **Laravel Ecosystem** and **Spring Boot Ecosystem**
